@@ -2,7 +2,6 @@ import com.vanniktech.maven.publish.MavenPublishBaseExtension
 import com.vanniktech.maven.publish.SonatypeHost
 
 plugins {
-    alias(androidx.plugins.library) apply false
     alias(kotlinz.plugins.multiplatform) apply false
     alias(kotlinz.plugins.serialization) apply false
     alias(kotlinz.plugins.compose) apply false
